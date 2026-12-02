@@ -1,18 +1,23 @@
-[tool.poetry]
+[project]
 name = "advent-of-code"
 version = "0.1.0"
-description = ""
-authors = ["Marek Lipan <marek.lipan@noimos.ai>"]
+description = "Advent of Code solutions"
+authors = [{ name = "Marek Lipan", email = "marek.lipan@noimos.ai" }]
 readme = "README.md"
-
-[tool.poetry.dependencies]
-python = "^3.11"
-requests = "^2.31.0"
-numpy = "^1.26.2"
-tqdm = "^4.66.1"
-python-dotenv = "^1.0.1"
-
+requires-python = ">=3.13"
+dependencies = [
+    "matplotlib>=3.10.0,<4",
+    "networkx>=3.4.2,<4",
+    "numpy>=2.1.0,<3",
+    "python-dotenv>=1.0.1,<2",
+    "requests>=2.31.0,<3",
+    "tqdm>=4.66.1,<5",
+]
 
 [build-system]
-requires = ["poetry-core"]
-build-backend = "poetry.core.masonry.api"
+requires = ["uv_build>=0.12.23,<0.13.0"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = "utils"
+module-root = ""

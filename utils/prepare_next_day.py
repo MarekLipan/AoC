@@ -4,10 +4,11 @@ Next day preparation script.
 
 import os
 import shutil
+
 import requests
 from dotenv import load_dotenv
 
-YEAR = 2024
+YEAR = 2026
 
 
 def main(year: str):
